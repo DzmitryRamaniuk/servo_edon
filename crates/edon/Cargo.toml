@@ -1,0 +1,15 @@
+[package]
+name = "edon"
+description = "A JavaScript runtime built on Servo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+edon_core.workspace = true
+edon_engine_servo = { workspace = true, optional = true }
+url.workspace = true
+
+[features]
+default = ["engine-servo"]
+engine-servo = ["dep:edon_engine_servo"]

@@ -1,0 +1,13 @@
+[package]
+name = "edon_engine_servo"
+description = "edon engine backed by a headless Servo webview"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+edon_core.workspace = true
+servo = { version = "=0.9.0", default-features = false, features = ["aws-lc-rs", "bundled", "harfrust", "js_jit"] }
+url.workspace = true
+dpi = "0.1"
+http = "1"

@@ -1,0 +1,10 @@
+[package]
+name = "edon_core"
+description = "Engine-independent part of edon: ops, module loading and the Engine trait"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+url.workspace = true
